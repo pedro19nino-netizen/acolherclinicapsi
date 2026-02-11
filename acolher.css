@@ -1,0 +1,172 @@
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    color: #333;
+    line-height: 1.6;
+    background-color:
+    #e8ceb0;
+}
+
+
+/* Cabeçalho */
+header {
+    background: #e8ceb0;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #de9c72;
+}
+
+
+.logo span {
+    color: #47803c;
+}
+
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    color: #99e794;
+}
+
+
+/* Seção Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+                url('Acolher.png');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 5%;
+    text-align: center;
+}
+
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #2c3e50;
+}
+
+
+.btn {
+    background: #99e794;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+
+.btn:hover {
+    background: #99e794;
+    transform: translateY(-2px);
+}
+
+
+/* Serviços */
+.services {
+    padding: 80px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+
+.service-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+
+.service-card h3 {
+    color: #99e794;
+    margin-bottom: 15px;
+}
+
+
+/* Contato */
+.contact {
+    background: #de9c72;
+    color: white;
+    padding: 80px 5%;
+    text-align: center;
+}
+
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+
+.whatsapp-link {
+    color: #2ecc71;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer {
+    padding: 10px 5%; /* Diminuímos de 20px para 10px em cima e embaixo */
+    text-align: center;
+    font-size: 0.8rem; /* Diminuímos um pouco o tamanho da letra */
+    color: #ffffff;
+    background-color: #de9c72; /* Mantendo a cor terracota */
+    width: 100%;
+}
+
+footer p {
+    margin: 0; /* Remove qualquer margem padrão do parágrafo que estica o rodapé */
+    line-height: 1.2; /* Diminui o espaço entre linhas */
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    nav { display: none; }
+}

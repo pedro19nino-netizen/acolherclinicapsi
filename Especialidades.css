@@ -1,0 +1,33 @@
+/* Container de Especialidades Centralizado */
+.services {
+    padding: 60px 5%;
+    display: grid;
+    /* Define o tamanho dos cards e permite que eles quebrem linha */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 320px)); 
+    gap: 30px;
+    justify-content: center; /* CENTRALIZA OS CARDS NO MEIO DA TELA */
+    max-width: 1200px;        /* Evita que os cards fiquem muito longe um do outro */
+    margin: 0 auto;           /* Centraliza o bloco inteiro na página */
+}
+
+/* Garante que o conteúdo dentro do card também esteja centralizado */
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ajuste específico para o Card de Vídeo Chamada ocupar a linha toda mas continuar centralizado */
+.service-card-destaque {
+    grid-column: 1 / -1; /* Ocupa a largura total da grade */
+    max-width: 800px;    /* Mas limita o tamanho do texto para ficar elegante */
+    margin: 20px auto;   /* Centraliza o card de destaque */
+    border: 2px solid #47803c;
+    background-color: #f9f2ea;
+}
